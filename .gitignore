@@ -1,0 +1,10 @@
+.DS_Store
+tests/e2e/async/
+tests/e2e/base/
+tests/e2e/conf-*/
+tests/e2e/*.log
+tests/e2e/*.out
+tests/e2e/chunk.*
+tests/e2e/mA
+tests/e2e/mB
+tests/e2e/dl.*

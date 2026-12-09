@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>asyncassembly</id>
+	<name>Async chunk assembly</name>
+	<summary>Lets desktop clients wait for large chunked uploads by polling instead of holding one long request open</summary>
+	<description>Answers the final MOVE of a large chunked upload from the desktop client with 202 Accepted and an OC-JobStatus-Location poll URL, then assembles the file after the response is sent. Proxies with short timeouts (Cloudflare's ~100 s) no longer cut off the assembly, so the client never re-uploads while the server is still writing. See nextcloud/server#31259 and #63071.</description>
+	<version>0.1.0</version>
+	<licence>agpl</licence>
+	<author>Maj Štrukelj</author>
+	<namespace>AsyncAssembly</namespace>
+	<types>
+		<dav/>
+	</types>
+	<category>files</category>
+	<website>https://github.com/struk3lj/nextcloud-asyncassembly</website>
+	<bugs>https://github.com/struk3lj/nextcloud-asyncassembly/issues</bugs>
+	<repository type="git">https://github.com/struk3lj/nextcloud-asyncassembly.git</repository>
+	<dependencies>
+		<php min-version="8.2"/>
+		<nextcloud min-version="33" max-version="35"/>
+	</dependencies>
+</info>
